@@ -492,6 +492,46 @@ show running-config | include snooping
 
 ---
 
+## 📸 Screenshots
+
+**Normal operation**
+
+![Normal operation](01-normal-operation.png)
+
+**Rogue server attack**
+
+![Rogue server attack](02-rogue-server-attack.png)
+
+**Snooping enabled**
+
+![Snooping enabled](03-snooping-enabled.png)
+
+**Attacker blocked**
+
+![Attacker blocked](04-attacker-blocked.png)
+
+**Server restored**
+
+![Server restored](05-server-restored.png)
+
+**Snooping verification**
+
+![Snooping verification](06-snooping-verification.png)
+
+**Snooping database**
+
+![Snooping database](07-snooping-database.png)
+
+**Rate limit and bindings**
+
+![Rate limit and bindings](08-rate-limit-and-bindings.png)
+
+**Running config**
+
+![Running config](09-running-config.png)
+
+---
+
 ## 👤 Author
 
 <div align="center">
